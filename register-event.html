@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>register</title>
+        <meta name="viewport">
+        <link rel="stylesheet" href="index.css">
+        
+
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="logo">
+                <img src="images/logo.png" alt="logo">
+                <h1>Club Culturel El Medina</h1>
+            </div>
+            <input type="checkbox" id="menu-toggle" hidden>
+
+            
+            <label for="menu-toggle" class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            
+            <nav class="main-nav">
+        <ul class="nav-list">
+                    <li>
+                        <a href="home.html">Acceuil</a>
+                    </li>
+                    <li>
+                        <a href="index.html">Connexion</a>
+                    </li>
+                    <li>
+                        <a href="events.html">Événements</a>
+                    </li>
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+                    <li>
+                        <a href="about.html">À propos</a>
+                    </li>
+                    <li>
+                        <a href="profile.html">Profile</a>
+                    </li>
+                    <li>
+                        <a href="register-event.html" class="active">Inscription événement</a>
+                    </li>
+                    <li>
+                        <a href="galerie.html">Galerie</a>
+                    </li>
+                    <li>
+                        <a href="adhesion.html">Adhesion</a>
+                    </li>
+                    <li>
+                        <a href="calendrier.html">Calendrier</a>
+                    </li>
+
+                </ul>
+            </nav>
+        </header>
+        <main>
+        <h2>Inscription à l'événement choisi :</h2>
+
+        <form id="register-form">
+            <label for="event">Choisir l'événement</label> <br>
+            <select name="event" id="event">
+                <option value="Soirée Gnawa Traditionnelle">Soirée Gnawa Traditionnelle</option>
+                <option value="Exposition Arts Modernes">Exposition Arts Modernes</option>
+                <option value="Atelier Théâtre Jeunes">Atelier Théâtre Jeunes</option>
+                <option value="Soirée Poésie Arabe">Soirée Poésie Arabe</option>
+            </select>
+            <br><br>
+
+            <label for="nom">Nom :</label><br>
+            <input type="text" id="nom" name="nom" required><br><br>
+
+            <label for="email">Email :</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="tel">Téléphone :</label><br>
+            <input type="tel" id="tel" name="telephone" pattern="[0-9]{8}" placeholder="8 chiffres" required><br><br>
+
+            <label for="places">Nombre de places :</label><br>
+            <input type="number" id="places" name="places" min="1" max="10" required><br><br>
+
+            <label for="message">Message :</label><br>
+            <textarea id="message" name="message" rows="4"></textarea><br><br>
+            <div id="success-message" class="success" style="display:none;"></div>
+            <div id="error-message" class="error" style="display:none;"></div>
+
+            <button class="btn" type="submit">S'inscrire</button>
+        </form>
+        </main>
+        <footer class="site-footer">
+            <p>© 2026 Club Culturel El Medina - Tunis | Tous droits réservés</p>
+        </footer>
+        <script src="js/script.js"></script>
+    </body>
+</html>
+    
